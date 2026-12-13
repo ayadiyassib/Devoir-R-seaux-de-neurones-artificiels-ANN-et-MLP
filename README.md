@@ -149,7 +149,7 @@ devoir_ann_mlp/
 
 ```bash
 # 1. Cloner le dépôt
-git clone <URL_DE_VOTRE_DEPOT_GITHUB>
+git clone [<URL_DE_VOTRE_DEPOT_GITHUB>](https://github.com/ayadiyassib/Devoir-R-seaux-de-neurones-artificiels-ANN-et-MLP.git)
 cd devoir_ann_mlp
 
 # 2. Créer et activer un environnement virtuel
